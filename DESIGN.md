@@ -27,7 +27,7 @@ Define all colors as CSS custom properties in `:root` inside `assets/css/style.c
 
 ## 3. Typography & Readability
 
-* **Display / Headings:** `'Playfair Display', Georgia, serif` (editorial magazine feel for Hero title and Article headlines; loaded via Google Fonts with clean serif fallback).
+* **Display / Headings:** `'Plus Jakarta Sans', sans-serif` (weights `600`, `700`, `800`; clean modern sans-serif for Hero title, section headings, card titles, and article headlines without ornate ampersands; loaded via Google Fonts).
 * **UI & Body:** `'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`
 * **Scale & Legibility:**
   * Base body text: `16px` (`17px` inside article prose), `line-height: 1.7`
