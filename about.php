@@ -124,7 +124,7 @@ require_once __DIR__ . '/includes/header.php';
         <span class="section-eyebrow">BIT21503 Web Development</span>
         <h2>Meet Our 10-Member Team</h2>
         <p class="section-subtitle">
-          Designed and engineered for BIT21503 Web Development (Chapters 1–6) at Universiti Tun Hussein Onn Malaysia (UTHM).
+          Designed and engineered for BIT21503 Web Development Project at Universiti Tun Hussein Onn Malaysia (UTHM).
         </p>
       </div>
       <a class="btn btn-accent btn-sm" href="contact.php">Get in Touch</a>
