@@ -44,11 +44,11 @@ $teamMembers = [
     ['initials' => 'M3', 'name' => 'Muhammad Aidil Nasrullah Bin Anuar', 'role' => 'UI/UX & Responsive CSS', 'matric' => 'CI250033'],
     ['initials' => 'M4', 'name' => 'Muhammad Syafiqi Bin Rozari', 'role' => 'JavaScript ES6 & DOM', 'matric' => 'CI250106'],
     ['initials' => 'M5', 'name' => 'Nurin Jazlina Binti Hafizh Abu Yala', 'role' => 'Auth & Session Security', 'matric' => 'CI250029'],
-    ['initials' => 'M6', 'name' => 'Team Member 06', 'role' => 'Writer Studio & Uploads', 'matric' => 'BIT21503 · Matric ID'],
-    ['initials' => 'M7', 'name' => 'Team Member 07', 'role' => 'REST API & Trip Planner', 'matric' => 'BIT21503 · Matric ID'],
-    ['initials' => 'M8', 'name' => 'Team Member 08', 'role' => 'Discovery & Weather API', 'matric' => 'BIT21503 · Matric ID'],
-    ['initials' => 'M9', 'name' => 'Team Member 09', 'role' => 'Admin Panel & Analytics', 'matric' => 'BIT21503 · Matric ID'],
-    ['initials' => 'M10', 'name' => 'Team Member 10', 'role' => 'Content, QA & Documentation', 'matric' => 'BIT21503 · Matric ID'],
+    ['initials' => 'M6', 'name' => 'Izzati Hannani Binti Rasid', 'role' => 'Writer Studio & Uploads', 'matric' => 'CI250012'],
+    ['initials' => 'M7', 'name' => 'Aqilah Nadhirah Binti Mohd Yusof', 'role' => 'REST API & Trip Planner', 'matric' => 'CI250047'],
+    ['initials' => 'M8', 'name' => 'Muhammad Harith Hakim Bin Zamani', 'role' => 'Discovery & Weather API', 'matric' => 'CI250138'],
+    ['initials' => 'M9', 'name' => 'Zaim Dzakwan Bin Azhar', 'role' => 'Admin Panel & Analytics', 'matric' => 'CCI250110'],
+    ['initials' => 'M10', 'name' => 'Ahmed Esmat Yousif Elkhidir', 'role' => 'Content, QA & Documentation', 'matric' => 'BI240003'],
 ];
 
 $pageTitle = 'About Explore More';
