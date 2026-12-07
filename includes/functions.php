@@ -357,3 +357,55 @@ function render_stars(float $avgRating, int $count = 0): string
         . '<span class="rating-score">' . e($text) . '</span>'
         . '</span>';
 }
+
+/**
+ * Render a reusable Explore More destination post card (DESIGN.md component).
+ *
+ * @param array<string, mixed> $post
+ */
+function render_post_card(array $post): string
+{
+    $postId = (int) ($post['post_id'] ?? 0);
+    $title = (string) ($post['title'] ?? '');
+    $state = (string) ($post['state'] ?? '');
+    $categoryName = (string) ($post['category_name'] ?? '');
+    $budget = (float) ($post['est_budget'] ?? 0);
+    $avgRating = (float) ($post['avg_rating'] ?? 0);
+    $commentCount = (int) ($post['comment_count'] ?? 0);
+    $authorId = (int) ($post['user_id'] ?? 0);
+    $authorName = (string) ($post['username'] ?? 'Explore More Writer');
+    $createdAt = (string) ($post['created_at'] ?? '');
+    $content = (string) ($post['content'] ?? '');
+    $coverSrc = safe_image_path((string) ($post['cover_image'] ?? ''));
+
+    ob_start();
+    ?>
+    <article class="post-card reveal">
+      <a class="post-card-media" href="post.php?id=<?php echo $postId; ?>">
+        <img
+          src="<?php echo e($coverSrc); ?>"
+          alt="<?php echo e($title . ' in ' . $state); ?>"
+          loading="lazy"
+          data-fallback="assets/images/placeholder-cover.svg"
+        >
+        <span class="card-badge-tl"><?php echo e($categoryName); ?></span>
+        <span class="card-badge-tr"><?php echo e(format_rm($budget)); ?></span>
+      </a>
+      <div class="post-card-body">
+        <div class="card-meta">
+          <span class="state-tag"><?php echo e($state); ?></span>
+          <?php echo render_stars($avgRating, $commentCount); ?>
+        </div>
+        <h3 class="post-card-title">
+          <a href="post.php?id=<?php echo $postId; ?>"><?php echo e($title); ?></a>
+        </h3>
+        <p class="post-card-excerpt"><?php echo e(excerpt($content, 125)); ?></p>
+        <div class="post-card-footer">
+          <a class="card-author" href="author.php?id=<?php echo $authorId; ?>"><?php echo e($authorName); ?></a>
+          <time datetime="<?php echo e($createdAt); ?>"><?php echo e(format_date($createdAt)); ?></time>
+        </div>
+      </div>
+    </article>
+    <?php
+    return (string) ob_get_clean();
+}

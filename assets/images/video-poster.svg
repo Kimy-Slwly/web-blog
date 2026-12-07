@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Explore More Malaysia travel highlight poster">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#072730"/>
+      <stop offset="55%" stop-color="#0F4C5C"/>
+      <stop offset="100%" stop-color="#1A6E82"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D95D14"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="980" cy="180" r="88" fill="url(#sun)" opacity="0.9"/>
+  <path d="M0 510 L240 340 L480 465 L760 280 L1050 460 L1280 350 L1280 720 L0 720 Z" fill="#0A3642" opacity="0.88"/>
+  <path d="M0 585 L310 460 L620 565 L960 440 L1280 555 L1280 720 L0 720 Z" fill="#062028"/>
+  <circle cx="640" cy="340" r="54" fill="rgba(217,93,20,0.92)"/>
+  <polygon points="626,315 668,340 626,365" fill="#FFFFFF"/>
+  <text x="640" y="455" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="44" font-weight="bold">Explore. Taste. Discover Malaysia.</text>
+  <text x="640" y="498" text-anchor="middle" fill="#E2E8F0" font-family="sans-serif" font-size="20" letter-spacing="3">TRAVEL HIGHLIGHT SHOWCASE · JOHOR TO BORNEO</text>
+</svg>
