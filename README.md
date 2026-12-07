@@ -55,9 +55,9 @@ Use these pre-seeded bcrypt-hashed accounts (included in `database/explore_more.
 
 | Role | Display Name | Email | Password | Access Level |
 | :--- | :--- | :--- | :--- | :--- |
-| **Admin** | Amirul Hakim | `admin@exploremore.my` | `Admin123!` | Full access: Writer Studio, Trip Planner, and `admin.php` (Category CRUD, Analytics, Moderation) |
-| **Writer 1** | Aisyah Rahman | `aisyah@exploremore.my` | `Writer123!` | Member access: Writer Studio (own Post CRUD & profile), Trip Planner, Comments/Ratings |
-| **Writer 2** | Daniel Tan | `daniel@exploremore.my` | `Writer123!` | Member access: Writer Studio (own Post CRUD & profile), Trip Planner, Comments/Ratings |
+| **Admin** | Asyraf Hakimi | `admin@exploremore.my` | `Admin123!` | Full access: Writer Studio, Trip Planner, and `admin.php` (Category CRUD, Analytics, Moderation) |
+| **Writer 1** | Syafiqi | `syafiqi@exploremore.my` | `Writer123!` | Member access: Writer Studio (own Post CRUD & profile), Trip Planner, Comments/Ratings |
+| **Writer 2** | Aiman | `aiman@exploremore.my` | `Writer123!` | Member access: Writer Studio (own Post CRUD & profile), Trip Planner, Comments/Ratings |
 
 You can also register a brand-new user account at `register.php`.
 

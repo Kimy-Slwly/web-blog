@@ -4,9 +4,9 @@
 -- Engine: InnoDB | Charset: utf8mb4 | Collation: utf8mb4_unicode_ci
 -- ============================================================================
 -- Seeded Test Login Credentials (bcrypt password_hash compatible):
---   Admin  : admin@exploremore.my   / Admin123!
---   Writer : aisyah@exploremore.my  / Writer123!
---   Writer : daniel@exploremore.my  / Writer123!
+--   Admin  : admin@exploremore.my    / Admin123!
+--   Writer : syafiqi@exploremore.my  / Writer123!
+--   Writer : aiman@exploremore.my    / Writer123!
 -- ============================================================================
 
 CREATE DATABASE IF NOT EXISTS `explore_more_db`
@@ -133,9 +133,9 @@ CREATE TABLE `saved_trips` (
 -- Seed Users (1 Admin, 2 Writers)
 -- ----------------------------------------------------------------------------
 INSERT INTO `users` (`user_id`, `username`, `email`, `password_hash`, `bio`, `avatar_path`, `role`, `created_at`) VALUES
-(1, 'Amirul Hakim', 'admin@exploremore.my', '$2y$10$XJZszFNg0aeFLQLuoyXwWe4qZJeb2LviHQzhrLbB2LGoh8hgHLQkG', 'Lead editor at Explore More based in Johor. Weekend road-tripper obsessed with heritage towns, coastal sunrises, and honest RM 10 hawker meals.', 'assets/images/default-avatar.svg', 'admin', '2026-09-01 09:00:00'),
-(2, 'Aisyah Rahman', 'aisyah@exploremore.my', '$2y$10$7uMpmWlJSlGMyzGsgQ8j0eVEpoyVWIytmw7AHB2xOebvz/R0dFoVm', 'Malaysian street-food hunter and kopitiam regular documenting family-run eateries from Penang to Melaka.', 'assets/images/default-avatar.svg', 'user', '2026-09-03 10:30:00'),
-(3, 'Daniel Tan', 'daniel@exploremore.my', '$2y$10$yjq/XpzWJn8PsSyNDr5JJ.XH4UCJc2Hm.Nx7mluy/.FfXtwKlqlCe', 'Borneo trail runner, island hopper, and budget itinerary planner sharing realistic student-friendly escapes across Malaysia.', 'assets/images/default-avatar.svg', 'user', '2026-09-05 14:15:00');
+(1, 'Asyraf Hakimi', 'admin@exploremore.my', '$2y$10$XJZszFNg0aeFLQLuoyXwWe4qZJeb2LviHQzhrLbB2LGoh8hgHLQkG', 'Lead editor at Explore More based in Johor. Weekend road-tripper obsessed with heritage towns, coastal sunrises, and honest RM 10 hawker meals.', 'assets/images/default-avatar.svg', 'admin', '2026-09-01 09:00:00'),
+(2, 'Syafiqi', 'syafiqi@exploremore.my', '$2y$10$7uMpmWlJSlGMyzGsgQ8j0eVEpoyVWIytmw7AHB2xOebvz/R0dFoVm', 'Malaysian street-food hunter and kopitiam regular documenting family-run eateries from Penang to Melaka.', 'assets/images/default-avatar.svg', 'user', '2026-09-03 10:30:00'),
+(3, 'Aiman', 'aiman@exploremore.my', '$2y$10$yjq/XpzWJn8PsSyNDr5JJ.XH4UCJc2Hm.Nx7mluy/.FfXtwKlqlCe', 'Borneo trail runner, island hopper, and budget itinerary planner sharing realistic student-friendly escapes across Malaysia.', 'assets/images/default-avatar.svg', 'user', '2026-09-05 14:15:00');
 
 -- ----------------------------------------------------------------------------
 -- Seed Categories (5 Food & Travel Categories)

@@ -87,9 +87,9 @@ All 5 tables use `InnoDB` (`utf8mb4_unicode_ci`) with explicit `FOREIGN KEY` con
 
 ### Seeded Test Accounts (`database/explore_more.sql`)
 
-- **Admin:** `admin@exploremore.my` / `Admin123!` (`role = 'admin'`)
-- **Writer 1:** `aisyah@exploremore.my` / `Writer123!` (`role = 'user'`)
-- **Writer 2:** `daniel@exploremore.my` / `Writer123!` (`role = 'user'`)
+- **Admin:** `admin@exploremore.my` / `Admin123!` (`role = 'admin'`) — Asyraf Hakimi
+- **Writer 1:** `syafiqi@exploremore.my` / `Writer123!` (`role = 'user'`) — Syafiqi
+- **Writer 2:** `aiman@exploremore.my` / `Writer123!` (`role = 'user'`) — Aiman
 
 ### Required Complex Queries
 
