@@ -39,11 +39,11 @@ if ($uRow) {
 
 // 10-member BIT21503 project team showcase (ready for group member details)
 $teamMembers = [
-    ['initials' => 'M1', 'name' => 'Team Member 01', 'role' => 'Project Lead & Architecture', 'matric' => 'BIT21503 · Matric ID'],
-    ['initials' => 'M2', 'name' => 'Team Member 02', 'role' => 'Database & SQL Schema', 'matric' => 'BIT21503 · Matric ID'],
-    ['initials' => 'M3', 'name' => 'Team Member 03', 'role' => 'UI/UX & Responsive CSS', 'matric' => 'BIT21503 · Matric ID'],
-    ['initials' => 'M4', 'name' => 'Team Member 04', 'role' => 'JavaScript ES6 & DOM', 'matric' => 'BIT21503 · Matric ID'],
-    ['initials' => 'M5', 'name' => 'Team Member 05', 'role' => 'Auth & Session Security', 'matric' => 'BIT21503 · Matric ID'],
+    ['initials' => 'M1', 'name' => 'Muhammad Asyraf Hakimi Bin Misran', 'role' => 'Project Lead & Architecture', 'matric' => 'CI250053'],
+    ['initials' => 'M2', 'name' => 'Aiman Bin Suhaimi', 'role' => 'Database & SQL Schema', 'matric' => 'CI250059'],
+    ['initials' => 'M3', 'name' => 'Muhammad Aidil Nasrullah Bin Anuar', 'role' => 'UI/UX & Responsive CSS', 'matric' => 'CI250033'],
+    ['initials' => 'M4', 'name' => 'Muhammad Syafiqi Bin Rozari', 'role' => 'JavaScript ES6 & DOM', 'matric' => 'CI250106'],
+    ['initials' => 'M5', 'name' => 'Nurin Jazlina Binti Hafizh Abu Yala', 'role' => 'Auth & Session Security', 'matric' => 'CI250029'],
     ['initials' => 'M6', 'name' => 'Team Member 06', 'role' => 'Writer Studio & Uploads', 'matric' => 'BIT21503 · Matric ID'],
     ['initials' => 'M7', 'name' => 'Team Member 07', 'role' => 'REST API & Trip Planner', 'matric' => 'BIT21503 · Matric ID'],
     ['initials' => 'M8', 'name' => 'Team Member 08', 'role' => 'Discovery & Weather API', 'matric' => 'BIT21503 · Matric ID'],
