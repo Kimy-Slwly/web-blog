@@ -245,7 +245,26 @@ while ($row = $commentsRes->fetch_assoc()) {
 }
 $commentsStmt->close();
 
-$hasAudioSummary = is_file(__DIR__ . '/assets/media/post-summary.mp3');
+$audioCandidates = [
+    'assets/media/post-' . $postId . '.mp3',
+];
+if (!empty($post['slug']) && is_string($post['slug'])) {
+    $safeSlug = preg_replace('/[^a-zA-Z0-9_-]/', '', $post['slug']) ?? '';
+    if ($safeSlug !== '') {
+        $audioCandidates[] = 'assets/media/post-' . $safeSlug . '.mp3';
+    }
+}
+$audioCandidates[] = 'assets/media/post-summary.mp3';
+
+$audioSrc = 'assets/media/post-summary.mp3';
+$hasAudioSummary = false;
+foreach ($audioCandidates as $candidateAudio) {
+    if (file_exists(__DIR__ . '/' . $candidateAudio)) {
+        $audioSrc = $candidateAudio;
+        $hasAudioSummary = true;
+        break;
+    }
+}
 $isEditingComment = $editingComment !== null;
 
 $paragraphs = preg_split('/\R{2,}/', trim((string) $post['content'])) ?: [];
@@ -373,7 +392,7 @@ require_once __DIR__ . '/includes/header.php';
         <span class="badge badge-soft">Listen on the go</span>
       </div>
       <audio controls preload="none">
-        <source src="assets/media/post-summary.mp3" type="audio/mpeg">
+        <source src="<?php echo e($audioSrc); ?>" type="audio/mpeg">
         Your browser does not support HTML5 audio playback. Read the full Malaysian travel guide below.
       </audio>
       <?php if (!$hasAudioSummary): ?>
