@@ -142,17 +142,17 @@ require_once __DIR__ . '/includes/header.php';
   <div class="container">
     <div class="video-showcase">
       <div class="video-frame reveal">
-        <video controls muted preload="metadata" poster="assets/images/video-poster.svg">
+        <video class="highlight-video" autoplay muted loop playsinline controls>
           <source src="assets/media/explore-highlight.mp4" type="video/mp4">
-          Your browser does not support embedded HTML5 video. You can explore our written destination guides on the <a href="explore.php">Explore page</a>.
+          Your browser does not support HTML5 video.
         </video>
       </div>
 
       <div class="reveal">
         <span class="section-eyebrow">Watch Our Journey</span>
-        <h2>Sixty Seconds Across Peninsular &amp; East Malaysia</h2>
+        <h2>Where Malaysia's City Skylines Meet Weekend Escapes</h2>
         <p>
-          From dawn fishermen jetties in Tanjung Balau and golden Sekinchan rice terraces to crisp mountain air in Kundasang and turquoise coral reefs off Semporna — see the places our community explores every weekend.
+          Start in the heart of Kuala Lumpur before branching out to coastal towns, paddy fields, and misty highlands — explore the destinations our community visits every weekend.
         </p>
         <p>
           Every guide on Explore More pairs authentic local photography with live Open-Meteo destination weather and one-click Trip Planner saving.

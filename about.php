@@ -39,16 +39,16 @@ if ($uRow) {
 
 // 10-member BIT21503 project team showcase (ready for group member details)
 $teamMembers = [
-    ['initials' => 'M1', 'name' => 'Muhammad Asyraf Hakimi Bin Misran', 'role' => 'Project Lead & Architecture', 'matric' => 'CI250053'],
-    ['initials' => 'M2', 'name' => 'Aiman Bin Suhaimi', 'role' => 'Database & SQL Schema', 'matric' => 'CI250059'],
-    ['initials' => 'M3', 'name' => 'Muhammad Aidil Nasrullah Bin Anuar', 'role' => 'UI/UX & Responsive CSS', 'matric' => 'CI250033'],
-    ['initials' => 'M4', 'name' => 'Muhammad Syafiqi Bin Rozari', 'role' => 'JavaScript ES6 & DOM', 'matric' => 'CI250106'],
-    ['initials' => 'M5', 'name' => 'Nurin Jazlina Binti Hafizh Abu Yala', 'role' => 'Auth & Session Security', 'matric' => 'CI250029'],
-    ['initials' => 'M6', 'name' => 'Izzati Hannani Binti Rasid', 'role' => 'Writer Studio & Uploads', 'matric' => 'CI250012'],
-    ['initials' => 'M7', 'name' => 'Aqilah Nadhirah Binti Mohd Yusof', 'role' => 'REST API & Trip Planner', 'matric' => 'CI250047'],
-    ['initials' => 'M8', 'name' => 'Muhammad Harith Hakim Bin Zamani', 'role' => 'Discovery & Weather API', 'matric' => 'CI250138'],
-    ['initials' => 'M9', 'name' => 'Zaim Dzakwan Bin Azhar', 'role' => 'Admin Panel & Analytics', 'matric' => 'CCI250110'],
-    ['initials' => 'M10', 'name' => 'Ahmed Esmat Yousif Elkhidir', 'role' => 'Content, QA & Documentation', 'matric' => 'BI240003'],
+    ['initials' => 'M1', 'photo_slug' => 'hakimi', 'name' => 'Muhammad Asyraf Hakimi Bin Misran', 'role' => 'Project Lead & Architecture', 'matric' => 'CI250053'],
+    ['initials' => 'M2', 'photo_slug' => 'aiman', 'name' => 'Aiman Bin Suhaimi', 'role' => 'Database & SQL Schema', 'matric' => 'CI250059'],
+    ['initials' => 'M3', 'photo_slug' => 'aidil', 'name' => 'Muhammad Aidil Nasrullah Bin Anuar', 'role' => 'UI/UX & Responsive CSS', 'matric' => 'CI250033'],
+    ['initials' => 'M4', 'photo_slug' => 'syafiqi', 'name' => 'Muhammad Syafiqi Bin Rozari', 'role' => 'JavaScript ES6 & DOM', 'matric' => 'CI250106'],
+    ['initials' => 'M5', 'photo_slug' => 'jazlina', 'name' => 'Nurin Jazlina Binti Hafizh Abu Yala', 'role' => 'Auth & Session Security', 'matric' => 'CI250029'],
+    ['initials' => 'M6', 'photo_slug' => 'izzati', 'name' => 'Izzati Hannani Binti Rasid', 'role' => 'Writer Studio & Uploads', 'matric' => 'CI250012'],
+    ['initials' => 'M7', 'photo_slug' => 'aqilah', 'name' => 'Aqilah Nadhirah Binti Mohd Yusof', 'role' => 'REST API & Trip Planner', 'matric' => 'CI250047'],
+    ['initials' => 'M8', 'photo_slug' => 'hakim', 'name' => 'Muhammad Harith Hakim Bin Zamani', 'role' => 'Discovery & Weather API', 'matric' => 'CI250138'],
+    ['initials' => 'M9', 'photo_slug' => 'zaim', 'name' => 'Zaim Dzakwan Bin Azhar', 'role' => 'Admin Panel & Analytics', 'matric' => 'CI250110'],
+    ['initials' => 'M10', 'photo_slug' => 'esmat', 'name' => 'Ahmed Esmat Yousif Elkhidir', 'role' => 'Content, QA & Documentation', 'matric' => 'BI240003'],
 ];
 
 $pageTitle = 'About Explore More';
@@ -131,9 +131,29 @@ require_once __DIR__ . '/includes/header.php';
     </div>
 
     <div class="team-grid">
+      <?php $teamPhotoExtensions = ['jpg', 'jpeg', 'png', 'webp']; ?>
       <?php foreach ($teamMembers as $member): ?>
+        <?php
+        $photoPath = null;
+        foreach ($teamPhotoExtensions as $ext) {
+            $candidate = 'assets/images/team/' . $member['photo_slug'] . '.' . $ext;
+            if (file_exists(__DIR__ . '/' . $candidate)) {
+                $photoPath = $candidate;
+                break;
+            }
+        }
+        ?>
         <article class="team-card reveal">
-          <div class="team-avatar-badge" aria-hidden="true"><?php echo e($member['initials']); ?></div>
+          <?php if ($photoPath !== null): ?>
+            <img
+              class="team-avatar-img"
+              src="<?php echo e($photoPath); ?>"
+              alt="<?php echo e($member['name']); ?>"
+              loading="lazy"
+            >
+          <?php else: ?>
+            <div class="team-avatar-badge" aria-hidden="true"><?php echo e($member['initials']); ?></div>
+          <?php endif; ?>
           <h3><?php echo e($member['name']); ?></h3>
           <span class="team-role"><?php echo e($member['role']); ?></span>
           <p class="team-matric"><?php echo e($member['matric']); ?></p>

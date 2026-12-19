@@ -592,19 +592,33 @@ p {
 }
 
 .team-avatar-badge {
-  width: 60px;
-  height: 60px;
+  width: 72px;
+  height: 72px;
   margin: 0 auto 0.85rem;
   border-radius: 50%;
   background-color: var(--color-primary-soft);
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 1.15rem;
+  font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: -0.01em;
   display: grid;
   place-items: center;
   border: 2px solid var(--color-border);
+}
+
+.team-avatar-img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  aspect-ratio: 1 / 1;
+  margin: 0 auto 0.85rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid var(--color-border);
+  background-color: var(--color-primary-soft);
+  box-shadow: var(--shadow-sm);
 }
 
 .team-role {
